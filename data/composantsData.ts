@@ -237,4 +237,56 @@ export const componentsData: Record<string, ComponentItem> = {
 
     `
   },
+   Ruban: {
+    id: "Ruban",
+    name: "Champ ruban",
+    description: "Le champ Ruban offre une fonctionnalité de menu supplémentaire à vos applications. Il permet de présenter dans une petite surface un grand nombre de champs rangés avec logique afin d'effectuer des choix.",
+    imageUrl: "/images/ruban/ruban.PNG",
+    githubUrl: "",
+    kotlinCode: `
+    GenericProgressBarComponent(
+        progress = 0.82f,//valeur de progression (0 à 1f)
+        textPosition = ProgressTextPosition.RIGHT,//NONE, CENTER, RIGHT, BOTTOM_RIGHT
+        height = 16.dp  //hauteur du composant
+     )`
+  },
+   Zonerepetee: {
+    id: "Zonerepetee",
+    name: "Champ Zone repetee:",
+    description: " Similaire à un tableau mais beaucoup plus personnalisable graphiquement, idéal pour afficher une liste de fiches (ex: catalogue de produits avec image, prix et bouton.",
+    imageUrl: "/images/repete/zonerepteVerticale.PNG",
+    githubUrl: "",
+    kotlinCode: `
+    GenericProgressBarComponent(
+        progress = 0.82f,//valeur de progression (0 à 1f)
+        textPosition = ProgressTextPosition.RIGHT,//NONE, CENTER, RIGHT, BOTTOM_RIGHT
+        height = 16.dp  //hauteur du composant
+     )`
+  },
+  Interrupteur: {
+    id: "Interrupteur:",
+    name: "Champ Interrupteur:",
+    description: "Utilisé comme un interrupteur moderne pour activer/désactiver une fonctionnalité.",
+    imageUrl: "/images/repete/zonerepteVerticale.PNG",
+    githubUrl: "",
+    kotlinCode: `
+    GenericProgressBarComponent(
+        progress = 0.82f,//valeur de progression (0 à 1f)
+        textPosition = ProgressTextPosition.RIGHT,//NONE, CENTER, RIGHT, BOTTOM_RIGHT
+        height = 16.dp  //hauteur du composant
+     )`
+  },
+    Dashboard: {
+    id: "Dashboard",
+    name: "Champ Dashboard:",
+    description: "Le champ Tableau de bord permet de créer facilement des tableaux de bord que l'utilisateur final pourra personnaliser et adapter à ses besoins. L'utilisateur pourra par exemple déplacer les différents éléments du tableau de bord, décider des éléments à visualiser, Les éléments affichés dans le champ Tableau de bord sont des Widget",
+    imageUrl: "/images/dashboard/dashboard.PNG",
+    githubUrl: "",
+    kotlinCode: `
+    GenericProgressBarComponent(
+        progress = 0.82f,//valeur de progression (0 à 1f)
+        textPosition = ProgressTextPosition.RIGHT,//NONE, CENTER, RIGHT, BOTTOM_RIGHT
+        height = 16.dp  //hauteur du composant
+     )`
+  },
 };
